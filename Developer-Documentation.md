@@ -4,7 +4,7 @@ There are 3 main areas where code should be edited:
 
 ### Layout of screens
 
-The xml files used in designing the layout of screens in the app is found here:
+The xml files used in designing the layout of screens in the app are found here:
 
 Friend_Builder/FriendBuilder/app/src/main/res/layout/
 
