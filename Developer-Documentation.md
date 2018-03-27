@@ -1,6 +1,12 @@
 ## Structure of the Code
 
-There are 3 main areas where code should be edited:
+There are 4 main areas where code should be edited:
+
+### Database
+
+We use Firebase to authenticate users and store user information. LoginActivity.java contains the logic for authenticating users and retrieving information from the database to display profile information. FirebaseDatabase and DatabaseReference objects are used to access the database.
+
+Friend_Builder/FriendBuilder/app/src/main/java/com/cse442/friend_builder/LoginActivity.java
 
 ### Layout of screens
 
@@ -20,4 +26,6 @@ Friend_Builder/FriendBuilder/app/src/main/java/com/cse442/friend_builder/
 This file defines what permissions are needed for the app (e.g. accessing location, etc.).  It also provides meta-data on the relationships between pages.
 
 Friend_Builder/FriendBuilder/app/src/main/AndroidManifest.xml
+
+
 
