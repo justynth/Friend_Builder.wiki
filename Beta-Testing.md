@@ -15,7 +15,7 @@ Target:
 The target is to test the ability to send a message to another user.
 
 Testing Procedure:
-
+Create an account or log in.  Go to the Users Near Me page.  Click the chat button next to the Admin user.  Type the message "hi" into the text box and click the green square to submit.
 
 Expected Outcome:
 You will see a bubble with "hi" and your username at the top left of the screen.
